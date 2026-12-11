@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Admission Form</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+    <h1 class="page-title">University Admission Form</h1>
+    <p class="page-session">Academic Session 2026-2027</p>
+    <p class="page-note">Please fill in all the required information carefully.</p>
+
+    <form class="admission-form" action="#" method="post" enctype="multipart/form-data">
+
+        <h2 class="section-title">1. Personal Information</h2>
+
+        <table class="form-table">
+            <tr>
+                <td class="label-cell"><label for="name">Full Name:</label></td>
+                <td><input class="form-control" type="text" id="name" name="name" required></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="father">Father's Name:</label></td>
+                <td><input class="form-control" type="text" id="father" name="father" required></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="dob">Date of Birth:</label></td>
+                <td><input class="form-control" type="date" id="dob" name="dob" required></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell">Gender:</td>
+                <td>
+                    <input class="radio-input" type="radio" id="male" name="gender" value="Male">
+                    <label class="radio-label" for="male">Male</label>
+
+                    <input class="radio-input" type="radio" id="female" name="gender" value="Female">
+                    <label class="radio-label" for="female">Female</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="cnic">CNIC / B-Form:</label></td>
+                <td><input class="form-control" type="text" id="cnic" name="cnic"></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="nationality">Nationality:</label></td>
+                <td><input class="form-control" type="text" id="nationality" name="nationality"></td>
+            </tr>
+        </table>
+
+        <h2 class="section-title">2. Contact Information</h2>
+
+        <table class="form-table">
+            <tr>
+                <td class="label-cell"><label for="email">Email Address:</label></td>
+                <td><input class="form-control" type="email" id="email" name="email" required></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="phone">Mobile Number:</label></td>
+                <td><input class="form-control" type="tel" id="phone" name="phone" required></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="city">City:</label></td>
+                <td>
+                    <select class="form-control" id="city" name="city">
+                        <option value="">Select City</option>
+                        <option>Bahawalpur</option>
+                        <option>Multan</option>
+                        <option>Lahore</option>
+                        <option>Karachi</option>
+                        <option>Islamabad</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="address">Complete Address:</label></td>
+                <td><textarea class="form-control" id="address" name="address" rows="3" cols="30"></textarea></td>
+            </tr>
+        </table>
+
+        <h2 class="section-title">3. Academic Information</h2>
+
+        <table class="academic-table">
+            <tr>
+                <th>Qualification</th>
+                <th>Institute Name</th>
+                <th>Total Marks</th>
+                <th>Obtained Marks</th>
+                <th>Passing Year</th>
+            </tr>
+
+            <tr>
+                <td class="qualification-cell">Matric</td>
+                <td><input class="form-control" type="text" name="matricInstitute"></td>
+                <td><input class="form-control" type="number" name="matricTotal"></td>
+                <td><input class="form-control" type="number" name="matricObtained"></td>
+                <td><input class="form-control" type="number" name="matricYear"></td>
+            </tr>
+
+            <tr>
+                <td class="qualification-cell">Intermediate</td>
+                <td><input class="form-control" type="text" name="interInstitute"></td>
+                <td><input class="form-control" type="number" name="interTotal"></td>
+                <td><input class="form-control" type="number" name="interObtained"></td>
+                <td><input class="form-control" type="number" name="interYear"></td>
+            </tr>
+        </table>
+
+        <h2 class="section-title">4. Admission Details</h2>
+
+        <table class="form-table">
+            <tr>
+                <td class="label-cell"><label for="program">Degree Program:</label></td>
+                <td>
+                    <select class="form-control" id="program" name="program" required>
+                        <option value="">Select Program</option>
+                        <option>BS Computer Science</option>
+                        <option>BS Information Technology</option>
+                        <option>BS Software Engineering</option>
+                        <option>BBA</option>
+                        <option>BS Mathematics</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="label-cell">Study Shift:</td>
+                <td>
+                    <input class="radio-input" type="radio" id="morning" name="shift" value="Morning">
+                    <label class="radio-label" for="morning">Morning</label>
+
+                    <input class="radio-input" type="radio" id="evening" name="shift" value="Evening">
+                    <label class="radio-label" for="evening">Evening</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="session">Academic Session:</label></td>
+                <td><input class="form-control" type="text" id="session" name="session" value="2026-2027"></td>
+            </tr>
+        </table>
+
+        <h2 class="section-title">5. Guardian Information</h2>
+
+        <table class="form-table">
+            <tr>
+                <td class="label-cell"><label for="guardian">Guardian Name:</label></td>
+                <td><input class="form-control" type="text" id="guardian" name="guardian"></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="relation">Relationship:</label></td>
+                <td>
+                    <select class="form-control" id="relation" name="relation">
+                        <option value="">Select Relationship</option>
+                        <option>Father</option>
+                        <option>Mother</option>
+                        <option>Brother</option>
+                        <option>Other</option>
+                    </select>
+                </td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="guardianPhone">Guardian Phone:</label></td>
+                <td><input class="form-control" type="tel" id="guardianPhone" name="guardianPhone"></td>
+            </tr>
+        </table>
+
+        <h2 class="section-title">6. Required Documents</h2>
+
+        <table class="form-table">
+            <tr>
+                <td class="label-cell"><label for="photo">Student Photograph:</label></td>
+                <td><input class="file-control" type="file" id="photo" name="photo"></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="cnicCopy">CNIC / B-Form Copy:</label></td>
+                <td><input class="file-control" type="file" id="cnicCopy" name="cnicCopy"></td>
+            </tr>
+
+            <tr>
+                <td class="label-cell"><label for="result">Previous Result Card:</label></td>
+                <td><input class="file-control" type="file" id="result" name="result"></td>
+            </tr>
+        </table>
+
+        <h2 class="section-title">7. Declaration</h2>
+
+        <p class="declaration-text">
+            I declare that all the information provided in this form
+            is correct and complete to the best of my knowledge.
+        </p>
+
+        <input class="check-input" type="checkbox" id="agree" name="declaration" required>
+        <label class="check-label" for="agree">I agree to the declaration.</label>
+
+        <br><br>
+
+        <label class="inline-label" for="signature">Applicant Name / Signature:</label>
+        <input class="form-control inline-control" type="text" id="signature" name="signature">
+
+        <br><br>
+
+        <label class="inline-label" for="date">Application Date:</label>
+        <input class="form-control inline-control" type="date" id="date" name="date">
+
+        <br><br>
+
+        <input class="btn btn-primary" type="submit" value="Submit Application">
+        <input class="btn btn-secondary" type="reset" value="Reset Form">
+
+    </form>
+
+</body>
+</html>

@@ -1,3 +1,345 @@
-h1 {
-    color: green;
+/* ==========================================================
+   University Admission Form
+   Class-based styles. Flat design, no gradients.
+   ========================================================== */
+
+:root {
+    --navy: #1f3a5f;
+    --navy-dark: #162b47;
+    --bg: #f3f5f8;
+    --surface: #ffffff;
+    --border: #cfd6df;
+    --border-strong: #9aa7b8;
+    --text: #1e2630;
+    --muted: #5b6776;
+    --danger: #b3261e;
+    --focus: #2f6fb3;
+    --radius: 4px;
+    --font: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 32px 20px 48px;
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text);
+    background: var(--bg);
+}
+
+/* ---------- Page header ---------- */
+
+.page-title {
+    margin: 0;
+    padding: 22px 28px 4px;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #fff;
+    background: var(--navy);
+    border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.page-session {
+    margin: 0;
+    padding: 0 28px 20px;
+    color: #c9d6e6;
+    background: var(--navy);
+    border-bottom: 4px solid var(--navy-dark);
+}
+
+.page-note {
+    margin: 0;
+    padding: 16px 28px;
+    color: var(--muted);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 0;
+    border-bottom: 0;
+}
+
+/* ---------- Form card ---------- */
+
+.admission-form {
+    padding: 8px 28px 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 0;
+    border-radius: 0 0 var(--radius) var(--radius);
+}
+
+.section-title {
+    margin: 28px 0 14px;
+    padding-bottom: 8px;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--navy);
+    border-bottom: 1px solid var(--border);
+}
+
+.declaration-text {
+    margin: 0 0 12px;
+}
+
+/* ---------- Label / field tables ---------- */
+
+.form-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.form-table td {
+    padding: 7px 0;
+    vertical-align: middle;
+}
+
+.label-cell {
+    width: 220px;
+    padding-right: 16px;
+    font-weight: 500;
+}
+
+label {
+    font-weight: 500;
+}
+
+/* ---------- Inputs ---------- */
+
+.form-control {
+    width: 100%;
+    max-width: 420px;
+    padding: 9px 12px;
+    font: inherit;
+    color: var(--text);
+    background: #fff;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+}
+
+textarea.form-control {
+    resize: vertical;
+    vertical-align: top;
+}
+
+.file-control {
+    width: 100%;
+    max-width: 420px;
+    padding: 6px;
+    font: inherit;
+    font-size: 0.875rem;
+    background: #fff;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+}
+
+.file-control::file-selector-button {
+    margin-right: 10px;
+    padding: 6px 12px;
+    font: inherit;
+    font-size: 0.875rem;
+    color: var(--navy);
+    background: #e8edf3;
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.file-control::file-selector-button:hover {
+    background: #dbe3ec;
+}
+
+.form-control:focus-visible,
+.file-control:focus-visible,
+.btn:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 1px;
+    border-color: var(--focus);
+}
+
+/* red only after the user has interacted with the field */
+.form-control:user-invalid {
+    border-color: var(--danger);
+    background: #fdf4f3;
+}
+
+/* ---------- Radios / checkbox ---------- */
+
+.radio-input,
+.check-input {
+    width: 16px;
+    height: 16px;
+    margin: 0 6px 0 0;
+    vertical-align: -3px;
+    accent-color: var(--navy);
+}
+
+.radio-label {
+    margin-right: 24px;
+    font-weight: 400;
+}
+
+.check-label {
+    font-weight: 400;
+}
+
+/* ---------- Academic table ---------- */
+
+.academic-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+}
+
+.academic-table th,
+.academic-table td {
+    padding: 8px;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+.academic-table th {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--navy);
+    background: #eaeff5;
+}
+
+.qualification-cell {
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.academic-table .form-control {
+    max-width: none;
+}
+
+/* ---------- Declaration: signature and date ---------- */
+
+.inline-label {
+    display: inline-block;
+    min-width: 220px;
+    margin-top: 4px;
+}
+
+.inline-control {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    padding: 10px 22px;
+    font: inherit;
+    font-weight: 600;
+    border-radius: var(--radius);
+    cursor: pointer;
+}
+
+.btn-primary {
+    margin-right: 10px;
+    color: #fff;
+    background: var(--navy);
+    border: 1px solid var(--navy);
+}
+
+.btn-primary:hover {
+    background: var(--navy-dark);
+    border-color: var(--navy-dark);
+}
+
+.btn-secondary {
+    color: var(--text);
+    background: #fff;
+    border: 1px solid var(--border-strong);
+}
+
+.btn-secondary:hover {
+    background: #eef1f5;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+    body {
+        padding: 0 0 32px;
+    }
+
+    .page-title,
+    .page-session,
+    .page-note {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .page-title {
+        border-radius: 0;
+    }
+
+    .admission-form {
+        padding: 4px 16px 24px;
+        border-radius: 0;
+    }
+
+    /* stack label above field */
+    .form-table,
+    .form-table tbody,
+    .form-table tr,
+    .form-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .form-table .label-cell {
+        padding: 10px 0 2px;
+    }
+
+    .form-table td {
+        padding-top: 0;
+        padding-bottom: 4px;
+    }
+
+    .form-control,
+    .file-control {
+        max-width: none;
+    }
+
+    .inline-label {
+        display: block;
+        min-width: 0;
+    }
+
+    /* academic table scrolls sideways */
+    .academic-table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .academic-table .form-control {
+        min-width: 110px;
+    }
+
+    .btn {
+        width: 100%;
+        margin: 0 0 10px;
+    }
+}
+
+/* ---------- Print ---------- */
+
+@media print {
+    body {
+        background: #fff;
+    }
+
+    .btn {
+        display: none;
+    }
 }
