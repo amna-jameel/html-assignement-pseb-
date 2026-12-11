@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Details Table</title>
+  <style>
+    table {
+      width: 750px;
+      border-collapse: separate;
+      border-spacing: 5px;
+      border: 1px solid #333;
+      padding: 4px;
+      font-family: "Times New Roman", serif;
+      font-size: 20px;
+      background-color: #fff;
+    }
+
+    th, td {
+      border: 1px solid #333;
+      padding: 10px 14px;
+    }
+
+    th {
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .side-label {
+      text-align: left;
+      vertical-align: middle;
+      font-weight: normal;
+      width: 140px;
+    }
+
+    td {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <thead>
+      <tr>
+        <th rowspan="2">Heading</th>
+        <th rowspan="2">Students</th>
+        <th colspan="3">Details</th>
+      </tr>
+      <tr>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Roll Number</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="side-label" rowspan="4">Student List</td>
+        <td>1</td>
+        <td>Victor</td>
+        <td>Computer Science</td>
+        <td>12345</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Williams</td>
+        <td>Electronics</td>
+        <td>23456</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Harry</td>
+        <td>Electrical</td>
+        <td>34567</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Rick</td>
+        <td>Civil</td>
+        <td>45678</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seminar Schedule</title>
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      font-size: 20px;
+      background-color: #fff;
+      padding: 20px;
+    }
+
+    h3 {
+      font-weight: normal;
+      margin-bottom: 16px;
+    }
+
+    table {
+      width: 780px;
+      border-collapse: separate;
+      border-spacing: 5px;
+      border: 1px solid #333;
+      padding: 4px;
+      background-color: #fff;
+    }
+
+    th, td {
+      border: 1px solid #333;
+      padding: 8px 14px;
+    }
+
+    th {
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .day-cell {
+      text-align: left;
+      vertical-align: middle;
+      font-weight: normal;
+      width: 140px;
+    }
+
+    .topic-cell {
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .begin-cell {
+      background-color: #ffffc8;
+      text-align: center;
+    }
+
+    .end-cell {
+      background-color: #b8b8f8;
+      text-align: center;
+    }
+
+    .end-green {
+      background-color: #c8f0c8;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+
+  <table>
+    <thead>
+      <tr>
+        <th rowspan="3">Day</th>
+        <th colspan="3">Seminar</th>
+      </tr>
+      <tr>
+        <th colspan="2">Schedule</th>
+        <th rowspan="2">Topic</th>
+      </tr>
+      <tr>
+        <th>Begin</th>
+        <th>End</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Monday (2 slots) -->
+      <tr>
+        <td class="day-cell" rowspan="2">Monday</td>
+        <td class="begin-cell">8:00 a.m.</td>
+        <td class="end-cell">5:00 p.m.</td>
+        <td class="topic-cell">Introduction to XML</td>
+      </tr>
+      <tr>
+        <td class="topic-cell" colspan="3">Validity: DTD and Relax NG</td>
+      </tr>
+
+      <!-- Tuesday (3 slots) -->
+      <tr>
+        <td class="day-cell" rowspan="3">Tuesday</td>
+        <td class="begin-cell">8:00 a.m.</td>
+        <td class="end-green">11:00 a.m.</td>
+        <td class="topic-cell" rowspan="2">XPath</td>
+      </tr>
+      <tr>
+        <td class="begin-cell">11:00 a.m.</td>
+        <td class="end-green">2:00 p.m.</td>
+      </tr>
+      <tr>
+        <td class="begin-cell">2:00 p.m.</td>
+        <td class="end-cell">5:00 p.m.</td>
+        <td class="topic-cell">XSL Transformations</td>
+      </tr>
+
+      <!-- Wednesday (1 slot) -->
+      <tr>
+        <td class="day-cell">Wednesday</td>
+        <td class="begin-cell">8:00 a.m.</td>
+        <td class="end-green">12:00 p.m.</td>
+        <td class="topic-cell">XSL Formatting Objects</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>

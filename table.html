@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Table Layout</title>
+  <style>
+    table {
+      width: 600px;
+      border-collapse: separate;
+      border-spacing: 5px;
+      border: 1px solid #333;
+      padding: 4px;
+      font-family: "Times New Roman", serif;
+      font-size: 20px;
+      background-color: #fff;
+    }
+
+    th, td {
+      border: 1px solid #333;
+      padding: 12px 16px;
+    }
+
+    th {
+      text-align: center;
+      font-weight: normal;
+    }
+
+    .rowspan-cell {
+      vertical-align: middle;
+      text-align: center;
+    }
+
+    .colspan-cell {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Columu 1</th>
+        <th>Columu 2</th>
+        <th>Columu 3</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="rowspan-cell" rowspan="2">Row 1 Cell 1</td>
+        <td>Row 1 Cell 2</td>
+        <td>Row 1 Cell 3</td>
+      </tr>
+      <tr>
+        <td>Row 2 Cell 2</td>
+        <td>Row 2 Cell 3</td>
+      </tr>
+      <tr>
+        <td class="colspan-cell" colspan="3">Row 3 Cell 1</td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
